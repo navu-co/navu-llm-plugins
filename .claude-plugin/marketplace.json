@@ -1,0 +1,8 @@
+{
+  "name": "navu",
+  "description": "Navu's plugin for asking about the websites you run with Navu.",
+  "owner": { "name": "Navu", "email": "support@navu.co" },
+  "plugins": [
+    { "name": "navu", "source": "./plugins/claude", "description": "Ask about the websites you run with Navu. Read-only.", "category": "analytics" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "navu",
+  "displayName": "Navu",
+  "version": "1.0.0",
+  "description": "Ask about the websites you run with Navu: traffic, visitor questions, requests, content and site health. Read-only.",
+  "author": { "name": "Navu", "email": "support@navu.co", "url": "https://navu.co" },
+  "homepage": "https://navu.co",
+  "repository": "https://github.com/navu-co/navu-llm-plugins",
+  "license": "MIT",
+  "keywords": ["analytics", "website", "visitors", "content", "chat"]
+}

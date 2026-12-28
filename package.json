@@ -1,0 +1,13 @@
+{
+  "name": "navu-llm-plugins",
+  "private": true,
+  "description": "Navu's plugins for Claude, ChatGPT and Codex",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/check.mjs",
+    "package": "npm run check && node scripts/package.mjs"
+  }
+}
